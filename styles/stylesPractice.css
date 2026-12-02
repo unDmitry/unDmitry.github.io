@@ -1,0 +1,71 @@
+.body-header {
+    text-align: center; /*Текст по центру*/
+    height: 40px;   /*Высота*/
+    background-color: whitesmoke;   /*Фон*/
+    padding-top: 20px;  /*Отступ от верха*/
+    
+    position: sticky;
+    top: 0;
+}
+
+.body-header__nav-link {
+    font-size: large;
+}
+
+.main-header__h1 {  /*Заголовок*/
+    color: red;
+    max-width: 1920px;
+    text-align: center;
+    background-color: yellow;   /*Фон*/
+    margin: 10px auto 100px; /*Отступ: В, Л+П, Н*/
+}
+
+.main__section {
+    width: 250px;
+    margin: 0 auto 300px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: black;   /*Фон*/
+    min-width: 200px;
+
+    /*position: sticky;
+    top: 40px;*/
+}
+
+.msection__h2 {
+    height: 40px;
+    font-size: 24px;
+    color: white;
+    line-height: 40px;
+    padding: 10px;
+}
+
+
+
+
+
+
+
+
+
+    /*Псевдокласс*/
+h2:hover {  /*При наведении*/
+    color: red;
+    text-align: center;
+    border-color: black;
+}
+h2:active { /*При нажатии*/
+    color: darkred;
+    text-align: end;
+}
+
+/*Находит первый элемент в родителе
+nav>:first-child {
+    color: green;
+}*/
+/*Находит последний элемент в родителе
+nav>:last-child {
+    color: red;
+}*/
+
+    /*Псевдокласс*/
